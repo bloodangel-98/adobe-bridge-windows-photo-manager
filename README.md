@@ -1,0 +1,1 @@
+# adobe-bridge-windows-photo-manager
